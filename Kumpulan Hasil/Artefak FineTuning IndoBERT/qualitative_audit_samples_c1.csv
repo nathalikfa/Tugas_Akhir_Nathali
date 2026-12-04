@@ -1,0 +1,41 @@
+﻿audit_id,validation_row_id,text,true_label,predicted_label,error_type,confidence_group,confidence,prob_negative,prob_positive,human_label,label_quality_assessment,error_characteristic,reviewer_notes,audit_status
+C1-AUDIT-001,411,Alhamdulillah sehat,0,1,False Positive,High,0.99688846,0.0031115084,0.99688846,,,,,Not Reviewed
+C1-AUDIT-002,677,SEMAKIN KEREN DAN HEBAT,0,1,False Positive,High,0.99688846,0.0031115084,0.99688846,,,,,Not Reviewed
+C1-AUDIT-003,2256,Bagus untuk pelindung diri dan keluarga,0,1,False Positive,High,0.99688846,0.0031115084,0.99688846,,,,,Not Reviewed
+C1-AUDIT-004,2609,Oke saya sudah vaksin,0,1,False Positive,High,0.99688846,0.0031115084,0.99688846,,,,,Not Reviewed
+C1-AUDIT-005,3135,Bagus amplikasi nya mantap,0,1,False Positive,High,0.99688846,0.0031115084,0.99688846,,,,,Not Reviewed
+C1-AUDIT-006,8195,Lebih mudah dan cepat,0,1,False Positive,High,0.99688846,0.0031115084,0.99688846,,,,,Not Reviewed
+C1-AUDIT-007,8655,Oke oke oke,0,1,False Positive,High,0.99688846,0.0031115084,0.99688846,,,,,Not Reviewed
+C1-AUDIT-008,8734,Sangat bagus paksin Astra sineca,0,1,False Positive,High,0.99688846,0.0031115084,0.99688846,,,,,Not Reviewed
+C1-AUDIT-009,8799,Bagus banget aplikasi nya terimakasih pa bi,0,1,False Positive,High,0.99688846,0.0031115084,0.99688846,,,,,Not Reviewed
+C1-AUDIT-010,9585,Moga bermanfaat buat kita semua,0,1,False Positive,High,0.99688846,0.0031115084,0.99688846,,,,,Not Reviewed
+C1-AUDIT-011,7708,"Terlalu banyak memakan memory, untuk menginstal aplikasi ini saya harus menghapus aplikasi tokopedIa yang justru sangat bermanfaat di masa pandemi ini.",0,1,False Positive,Low,0.91796696,0.08203305,0.91796696,,,,,Not Reviewed
+C1-AUDIT-012,2608,"Selamat sore Admin, terimakasih notifikasi vaksin yang saya baca hari ini walaupun telah melaksanakannya pada 26 Agustus 2021. Dalam informasi tersebut juga menyebutkan jadwal vaksin ke 2 pada tanggal 24 oktober 2021, sedangkan actual vaksin ke 2 telah dilaksanakan pada tanggal 26 September 2021dan Sertifikat vaksin ke 2 belum muncul. INDAHNYA....",0,1,False Positive,Low,0.96926606,0.03073393,0.96926606,,,,,Not Reviewed
+C1-AUDIT-013,2603,"Banyak bag nya kan aplikasi ini buat satu negara kayak aplikasi murah,han ya kolo mau reting bagus ya niat dong buat aplikasi nya jangan dadakan",0,1,False Positive,Low,0.98147124,0.018528797,0.98147124,,,,,Not Reviewed
+C1-AUDIT-014,9104,Aplikasi penting yg ggak pernah bagus operasinya....ya ini.,0,1,False Positive,Low,0.9843062,0.01569379,0.9843062,,,,,Not Reviewed
+C1-AUDIT-015,1621,Coba dulu kalau bagus kasih 10 bintang,0,1,False Positive,Low,0.98482555,0.015174447,0.98482555,,,,,Not Reviewed
+C1-AUDIT-016,3979,Sebenernya saya kurang suka menggunakan app ini.saya download karena terpaksa bijakan masuk mall mengharuskan menggunakan app ini semoga ke depanya app ini bisa lebih bermanfaat.terimakssih,0,1,False Positive,Low,0.9849563,0.015043661,0.9849563,,,,,Not Reviewed
+C1-AUDIT-017,9789,Dicoba dulu aja..klw bagus sy kasih 5 bintang,0,1,False Positive,Low,0.9860308,0.013969154,0.9860308,,,,,Not Reviewed
+C1-AUDIT-018,3282,Percepat dah perbaikannya jangan lelet banget kerjanya..,0,1,False Positive,Low,0.9894907,0.010509383,0.9894907,,,,,Not Reviewed
+C1-AUDIT-019,9122,"Gak efektif.. dan masih harus banyak di perbaiki, biar bisa mudah digunakan untuk khalayak",0,1,False Positive,Low,0.99036634,0.009633653,0.99036634,,,,,Not Reviewed
+C1-AUDIT-020,4014,"Aplikasinya bagus, tadinya yg coba pertama gk bisa di buka trs aku coba lagi, alhamdulillah bisa, 🙏👍",0,1,False Positive,Low,0.9939731,0.006026952,0.9939731,,,,,Not Reviewed
+C1-AUDIT-021,8268,Sayang nomor nik dan ktp gak cocok Aneh yaaaaa,1,0,False Negative,High,0.9995728,0.9995728,0.0004272079,,,,,Not Reviewed
+C1-AUDIT-022,24,Nih nok ko ih lu kan nyuruh tp ga km ni kyk kui Ulu ku itu nih yg jgn monopoli mcm jenuh nsojo! Aku mau tanya dong ji itu,1,0,False Negative,High,0.9995695,0.9995695,0.0004305571,,,,,Not Reviewed
+C1-AUDIT-023,4203,"Boleh jg aplikasinya....cuma logo lokasi itu sllu muncul di layar atas,kl logo apkikasi bisa kita nonaktifkn di pengaturan biar tdk muncul di lyr ats dn membuat battre hp cpt habis....bisa ga tnpa lokasi di aktifkn,aplikasi ttp bs berjalan...",1,0,False Negative,High,0.9995695,0.9995695,0.0004305571,,,,,Not Reviewed
+C1-AUDIT-024,8254,Gawe delok sertifikat tok,1,0,False Negative,High,0.99956864,0.99956864,0.00043139848,,,,,Not Reviewed
+C1-AUDIT-025,5493,Lokasi terus as,1,0,False Negative,High,0.99956685,0.99956685,0.00043308618,,,,,Not Reviewed
+C1-AUDIT-026,3383,"sering eror, maaf ini buka solusi yang bagus ,karena banyak HP yang gak bisa aplikasi ny",1,0,False Negative,High,0.999566,0.999566,0.0004339325,,,,,Not Reviewed
+C1-AUDIT-027,2,"Terpaksa punya aplikasi ini, Krn diwajibkan biar bs masuk Mall, RS, Bank, hingga mau ke Bandara. Mgkn nanti mau masuk kuliah juga wajib scan disini... Oke, bintang 🌟 5 lah buat Pak Luhut...",1,0,False Negative,High,0.99955577,0.99955577,0.00044421834,,,,,Not Reviewed
+C1-AUDIT-028,4692,Lokasi saya sering kesana kemari😭 padahal saya dirumah aja,1,0,False Negative,High,0.99955314,0.99955314,0.00044682767,,,,,Not Reviewed
+C1-AUDIT-029,9363,Peduli nasib tiyang alit nje pak Joko Widodo,1,0,False Negative,High,0.9995497,0.9995497,0.0004503306,,,,,Not Reviewed
+C1-AUDIT-030,2633,Aplikasi peduli lindungi saya gak bs di buka... slalu muncul keterangan.. lokasi buatan terdeteksi...,1,0,False Negative,High,0.99954176,0.99954176,0.00045831292,,,,,Not Reviewed
+C1-AUDIT-031,7087,Bagus sekali !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! !!!!!!!!!!!,1,0,False Negative,Low,0.91117966,0.91117966,0.088820286,,,,,Not Reviewed
+C1-AUDIT-032,4838,ini baru cocok,1,0,False Negative,Low,0.9254997,0.9254997,0.074500255,,,,,Not Reviewed
+C1-AUDIT-033,5966,"Untuk saat ini sudah oke lah, awal² sih nyebelin. Emosi jiwa sy di bikin nya 🤣",1,0,False Negative,Low,0.92889404,0.92889404,0.07110591,,,,,Not Reviewed
+C1-AUDIT-034,603,"Mudah diakses,tp kadang 2 error ,lebih ditingkatan lg",1,0,False Negative,Low,0.9293763,0.9293763,0.070623666,,,,,Not Reviewed
+C1-AUDIT-035,9429,"Tidak semua orang tahan akan bahan pengawet makanan dan minuman yang mengandung pengawet kimia, sehingga membuat mereka lebih cepat terinfeksi virus Corona, sesat nafas karena konsumsi bahan pengawet makanan",1,0,False Negative,Low,0.9301734,0.9301734,0.06982663,,,,,Not Reviewed
+C1-AUDIT-036,3925,"Rada ngelag aplikasinya, tapi oke",1,0,False Negative,Low,0.93349147,0.93349147,0.06650853,,,,,Not Reviewed
+C1-AUDIT-037,3723,Tanpa celah sukses terus tingkat kalau bisa buat deteksi suhu tubuh aktif,1,0,False Negative,Low,0.9336126,0.9336126,0.06638737,,,,,Not Reviewed
+C1-AUDIT-038,4861,"Alhamdulillah akhirnya sertifikat 1&2 udh keluar. Buat yg belum, sabar aja tahan ga usah pake emosi... Aq udh merasakan manfaat apk ini. Maju terus anak bangsa buat berkarya. Yg penting SDMnya ada & mumpuni. SEMANGAT!!! UDH TA KASI BINTANG 5. Aq proses vaksis D1 dr bl.Juli yaaa , jd kl yg masih pada download ini baru2 ga usah pake emosi deh, sabar aja!",1,0,False Negative,Low,0.9348725,0.9348725,0.06512755,,,,,Not Reviewed
+C1-AUDIT-039,8260,"Sudah cukup baik dan mudah dimengerti, tingkatkan terus, agar tidal lemot utk menampung lebih banyak lg",1,0,False Negative,Low,0.9351691,0.9351691,0.064830884,,,,,Not Reviewed
+C1-AUDIT-040,332,InshaAllah mudah mudahan sehat Dunia Akhirat.. Dan Tolong dong sertipikat Vaksinnya disegerakan..,1,0,False Negative,Low,0.93569994,0.93569994,0.06430006,,,,,Not Reviewed

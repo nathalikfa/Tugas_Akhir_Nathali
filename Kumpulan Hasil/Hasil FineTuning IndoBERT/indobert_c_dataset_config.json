@@ -1,0 +1,114 @@
+{
+    "experiment": {
+        "name": "IndoBERT Model C",
+        "stage": "4.a - Final Refined Dataset Preparation",
+        "task": "Binary Sentiment Classification",
+        "dataset": "IGAR SATUSEHAT",
+        "model_checkpoint": "indobenchmark/indobert-base-p1",
+        "created_at_utc": "2026-10-28T15:03:25.206474+00:00"
+    },
+    "dataset": {
+        "total_rows": 98098,
+        "total_unique_groups": 97367,
+        "text_column": "text",
+        "target_column": "final_label",
+        "label_mapping": {
+            "negative": 0,
+            "positive": 1
+        },
+        "model_input_columns": [
+            "text",
+            "final_label"
+        ],
+        "original_columns": [
+            "text",
+            "score",
+            "label",
+            "seed_label",
+            "seed_label_refined",
+            "cluster",
+            "final_label"
+        ],
+        "audit_columns": [
+            "text_normalized",
+            "group_id"
+        ]
+    },
+    "splitting": {
+        "method": "StratifiedGroupKFold",
+        "strategy": "Two-stage group-aware split",
+        "train_ratio": 0.8,
+        "validation_ratio": 0.1,
+        "test_ratio": 0.1,
+        "random_seed": 42,
+        "group_column": "group_id",
+        "group_normalization": [
+            "strip",
+            "lowercase"
+        ],
+        "test_n_splits": 10,
+        "validation_n_splits": 9,
+        "fold_selection": "Minimum sum of relative size error and relative positive-class ratio error"
+    },
+    "tokenization": {
+        "tokenizer": "indobenchmark/indobert-base-p1",
+        "add_special_tokens": true,
+        "max_length_candidate": 128,
+        "max_length_status": "Candidate; confirm using training set",
+        "additional_text_preprocessing": false,
+        "padding_strategy": "To be defined during fine-tuning",
+        "truncation": true
+    },
+    "subsets": {
+        "train": {
+            "filename": "indobert_c_train.csv",
+            "rows": 78478,
+            "negative": 69437,
+            "positive": 9041,
+            "positive_ratio": 0.115204,
+            "sha256": "e5ebf850791e875fc6a564e2f1a0a2e517ecfb05e43c85afb83b3f2c136807eb"
+        },
+        "validation": {
+            "filename": "indobert_c_validation.csv",
+            "rows": 9812,
+            "negative": 8685,
+            "positive": 1127,
+            "positive_ratio": 0.114859,
+            "sha256": "98cb7f33cbd5b786370a6511925682cb7c9a0fec7bae7abb59e290e84ea5c07e"
+        },
+        "test": {
+            "filename": "indobert_c_test.csv",
+            "rows": 9808,
+            "negative": 8688,
+            "positive": 1120,
+            "positive_ratio": 0.114192,
+            "sha256": "a62de46edeb9ed560485dcc4be260efb04b245a95ebcd57f07233fa239e95ae9"
+        }
+    },
+    "audit": {
+        "missing_values": 0,
+        "empty_texts": 0,
+        "exact_duplicate_rows": 0,
+        "normalized_duplicate_groups": 595,
+        "normalized_duplicate_extra_rows": 731,
+        "conflict_groups": 2,
+        "conflict_rows": 5,
+        "conflict_file": {
+            "filename": "indobert_c_label_conflicts.csv",
+            "rows": 5,
+            "conflict_groups": 2,
+            "sha256": "4898f79fbb798b268f3f46e6a80140b28bfd93431dd11a77890b21da8e5f6709"
+        },
+        "index_overlap": 0,
+        "group_overlap": 0,
+        "semantic_duplicate_audit": "Not performed",
+        "conflict_label_resolution": "Unresolved; original labels retained"
+    },
+    "imbalance": {
+        "majority_class": "negative",
+        "minority_class": "positive",
+        "resampling_applied": false,
+        "handling_strategy": "To be determined in stage 4.b; training subset only",
+        "validation_test_distribution": "Original class distribution retained"
+    }
+}
